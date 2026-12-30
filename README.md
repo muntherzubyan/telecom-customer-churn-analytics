@@ -18,3 +18,10 @@ In telecom and subscription operations, retaining existing customers is far chea
 Kaggle CSV → BigQuery (raw_telco_customers) → SQL View (vw_clean_customers)
      ↓
 Power BI Star Schema & DAX → 2-Page Interactive Dashboard
+```
+
+### Page 1: Executive Churn & Revenue Overview
+![Executive Churn Overview](assets/page1_executive_overview.png)
+
+### Page 2: Support Services & Customer Risk Segmentation
+![Support & Risk Analysis](assets/page2_support_risk_analysis.png)
