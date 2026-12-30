@@ -15,4 +15,6 @@ In telecom and subscription operations, retaining existing customers is far chea
 - **Analytics & KPIs:** DAX (dedicated `_Measures` table)
 
 ```text
-Kaggle CSV → BigQuery (raw_telco_customers) → SQL View (vw_clean_customers) → Power BI Star Schema & DAX → 2-Page Dashboard
+Kaggle CSV → BigQuery (raw_telco_customers) → SQL View (vw_clean_customers)
+     ↓
+Power BI Star Schema & DAX → 2-Page Interactive Dashboard
